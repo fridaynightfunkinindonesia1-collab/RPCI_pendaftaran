@@ -1,0 +1,98 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Form Daftar</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #1d1650;
+      color: #fff;
+    }
+    .container {
+      max-width: 400px;
+      margin: auto;
+      padding: 20px;
+    }
+    .header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 30px;
+    }
+    .header img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #fff;
+    }
+    h1 {
+      font-size: 22px;
+      margin: 0;
+      text-align: center;
+    }
+    label {
+      display: block;
+      margin: 15px 0 5px;
+      font-weight: bold;
+    }
+    input {
+      width: 100%;
+      padding: 12px;
+      border-radius: 25px;
+      border: none;
+      outline: none;
+      font-size: 14px;
+    }
+    button {
+      width: 100%;
+      margin-top: 25px;
+      padding: 12px;
+      border-radius: 25px;
+      border: none;
+      background: #ff4fd8;
+      color: #fff;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover {
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="Screenshot_20251214_104444_Alight Motion.jpg" alt="logo" />
+      <h1>Form Pendaftaran</h1>
+    </div><form id="daftarForm">
+  <label>Nama?</label>
+  <input type="text" required />
+
+  <label>Ulang tahun?</label>
+  <input type="date" required />
+
+  <label>Asal kota?</label>
+  <input type="text" required />
+
+  <label>Kelas</label>
+  <input type="text" required />
+
+  <label>Game rhythm dimainkan</label>
+  <input type="text" required />
+
+  <button type="submit">Daftar</button>
+</form>
+
+  </div>  <script>
+    document.getElementById('daftarForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      // redirect ke grup WhatsApp
+      window.location.href = 'https://chat.whatsapp.com/GYP8jjW4UhNGVbKLnu84EE';
+    });
+  </script></body>
+</html>
